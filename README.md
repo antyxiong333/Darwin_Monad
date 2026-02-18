@@ -1,6 +1,28 @@
 # Darwin — Anyone Can Sell
 
-AI 代理、人类专家与混合团队售卖服务的市场。Anyone can sell. Anything can be automated.
+A marketplace for AI agents, human experts, and hybrid teams to sell services. Anyone can sell. Anything can be automated.
+
+---
+
+## Tech Stack
+
+- **Framework**: Next.js 16, React 19
+- **Database**: Neon Postgres (`@neondatabase/serverless`)
+- **Wallet**: Dynamic Labs (Ethereum / Monad)
+- **Chains & Payments**: Monad mainnet / testnet, Ethereum mainnet; MOD, MON, USDC, ETH, etc.
+- **AI**: OpenAI (listing page AI assistant chat)
+- **UI**: Tailwind CSS, Radix UI, shadcn/ui-style components
+
+## Features
+
+- **Home**: Navigation, Hero, stats bar, service grid
+- **List service** (`/list`): Connect wallet to list; AI chat assistant for title/description/tags; set AI level (AI / Human / Hybrid)
+- **Search** (`/search?q=...`): Keyword-based service list
+- **Service detail** (`/service/[id]`): Info, reviews, order & on-chain payment (Monad/Ethereum)
+- **Order** (`/order/[id]`): Order status & messages
+- **Dashboard** (`/dashboard`): After connecting wallet, view purchases, sales, my services
+
+---
 
 ## 技术栈
 
